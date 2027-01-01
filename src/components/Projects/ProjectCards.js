@@ -2,37 +2,68 @@ import React from "react";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
 import { CgWebsite } from "react-icons/cg";
-import { BsGithub } from "react-icons/bs";
+import { BsGithub, BsPlayFill } from "react-icons/bs";
 
-function ProjectCards(props) {
+function ProjectCards({
+  imgPath,
+  title,
+  description,
+  tags,
+  ghLink,
+  ghLabel = "GitHub",
+  demoLink,
+  demoLabel = "Demo",
+  playLink,
+}) {
   return (
     <Card className="project-card-view">
-      <Card.Img variant="top" src={props.imgPath} alt="card-img" />
+      <Card.Img variant="top" src={imgPath} alt={`${title} preview`} />
       <Card.Body>
-        <Card.Title>{props.title}</Card.Title>
-        <Card.Text style={{ textAlign: "justify" }}>
-          {props.description}
-        </Card.Text>
-        <Button variant="primary" href={props.ghLink} target="_blank">
-          <BsGithub /> &nbsp;
-          {props.isBlog ? "Blog" : "GitHub"}
-        </Button>
-        {"\n"}
-        {"\n"}
+        <Card.Title as="h3">{title}</Card.Title>
+        <Card.Text className="justify-text">{description}</Card.Text>
 
-        {/* If the component contains Demo link and if it's not a Blog then, it will render the below component  */}
-
-        {!props.isBlog && props.demoLink && (
-          <Button
-            variant="primary"
-            href={props.demoLink}
-            target="_blank"
-            style={{ marginLeft: "10px" }}
-          >
-            <CgWebsite /> &nbsp;
-            {"Demo"}
-          </Button>
+        {tags && tags.length > 0 && (
+          <ul className="project-tags" aria-label="Technologies">
+            {tags.map((tag) => (
+              <li className="project-tag" key={tag}>
+                {tag}
+              </li>
+            ))}
+          </ul>
         )}
+
+        <div className="project-card-buttons">
+          {playLink && (
+            <Button
+              variant="primary"
+              href={playLink}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <BsPlayFill /> &nbsp;Play
+            </Button>
+          )}
+          {ghLink && (
+            <Button
+              variant="primary"
+              href={ghLink}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <BsGithub /> &nbsp;{ghLabel}
+            </Button>
+          )}
+          {demoLink && (
+            <Button
+              variant="primary"
+              href={demoLink}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <CgWebsite /> &nbsp;{demoLabel}
+            </Button>
+          )}
+        </div>
       </Card.Body>
     </Card>
   );
