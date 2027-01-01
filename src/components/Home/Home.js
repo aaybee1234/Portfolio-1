@@ -13,19 +13,19 @@ function Home() {
         <Container className="home-content">
           <Row>
             <Col md={7} className="home-header">
-              <h1 style={{ paddingBottom: 15 }} className="heading">
+              <p style={{ paddingBottom: 15 }} className="h1 heading">
                 Hi There!{" "}
-                <span className="wave" role="img" aria-labelledby="wave">
+                <span className="wave" role="img" aria-label="waving hand">
                   👋🏻
                 </span>
-              </h1>
+              </p>
 
               <h1 className="heading-name">
                 I'M
-                <strong className="main-name"> Abubakar M Arshad</strong>
+                <strong className="main-name"> Abubakr Arshad</strong>
               </h1>
 
-              <div style={{ padding: 50, textAlign: "left" }}>
+              <div className="home-type" style={{ padding: 50, textAlign: "left" }}>
                 <Type />
               </div>
             </Col>
@@ -33,7 +33,7 @@ function Home() {
             <Col md={5} style={{ paddingBottom: 20 }}>
               <img
                 src={homeLogo}
-                alt="home pic"
+                alt=""
                 className="img-fluid"
                 style={{ maxHeight: "450px" }}
               />

@@ -1,13 +1,9 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
+import { Link } from "react-router-dom";
 import myImg from "../../Assets/avatar.svg";
 import Tilt from "react-parallax-tilt";
-import {
-  AiFillGithub,
-  AiOutlineTwitter,
-  AiFillInstagram,
-} from "react-icons/ai";
-import { FaLinkedinIn } from "react-icons/fa";
+import socialLinks from "../socialLinks";
 
 function Home2() {
   return (
@@ -15,99 +11,69 @@ function Home2() {
       <Container>
         <Row>
           <Col md={8} className="home-about-description">
-            <h1 style={{ fontSize: "2.6em" }}>
+            <h2 style={{ fontSize: "2.6em" }}>
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
-            </h1>
-            <p className="home-about-body">
-            I'm Abubakar Arshad, a Trainee DevOps Engineer. 
-
-            As a proactive learner, I stay updated with the latest DevOps trends. I thrive on problem-solving and embrace challenges. With strong communication skills, I collaborate effectively to ensure project success.
-
-            As a DevOps Engineer, I'm committed to making a meaningful impact in the tech industry. I believe my dedication and enthusiasm will be valuable assets in various projects."
-              <br />
-              <br />I am fluent in classics like
-              <i>
-                <b className="purple"> PHP,Javascript and Python. </b>
-              </i>
-              <br />
-              <br />
-              My field of Interest's are building new &nbsp;
-              <i>
-                <b className="purple">Infrastructures whether it's on-cloud or on-prem, Deploying new Products and apllications </b> and
-                also in areas related to{" "}
+            </h2>
+            <div className="home-about-body">
+              <p>
+                I'm Abubakr Arshad, a{" "}
+                <b className="purple">DevOps Engineer</b> with 3.5 years of
+                experience running production cloud infrastructure on{" "}
+                <b className="purple">AWS</b>.
+              </p>
+              <p>
+                My day-to-day covers{" "}
                 <b className="purple">
-                  Machine Learning, Cloud Automation and services.
+                  CI/CD pipelines with Jenkins and Docker
                 </b>
-              </i>
-              <br />
-              <br />
-              Whenever possible, I also apply my passion for deploying products
-              with <b className="purple">Node.js</b> and
-              <i>
-                <b className="purple">
-                  {" "}
-                  Modern Javascript Library and Frameworks such as react.js or react-native
-                </b>
-              </i>
-              &nbsp; on
-              <i>
-                <b className="purple"> Aws and Gcp</b>
-              </i>
-            </p>
+                , containerised workloads on{" "}
+                <b className="purple">ECS and Kubernetes</b>, and{" "}
+                <b className="purple">infrastructure as code with Terraform</b>{" "}
+                and Ansible, plus incident response and keeping production
+                systems healthy.
+              </p>
+              <p>
+                I also work on the security side of operations:{" "}
+                <b className="purple">cloud security posture</b> remediation,{" "}
+                <b className="purple">IAM governance</b> and least-privilege
+                access, SSL/TLS certificate management, and I led my team's{" "}
+                <b className="purple">SOC audit</b> project.
+              </p>
+              <p>
+                Curious how on-call feels? Try the{" "}
+                <Link to="/project" className="purple">
+                  On-Call Simulator
+                </Link>
+                , a small incident-response game I built.
+              </p>
+            </div>
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
+              <img src={myImg} className="img-fluid" alt="" />
             </Tilt>
           </Col>
         </Row>
         <Row>
           <Col md={12} className="home-about-social">
-            <h1>FIND ME ON</h1>
+            <h2 className="h1">FIND ME ON</h2>
             <p>
               Feel free to <span className="purple">connect </span>with me
             </p>
             <ul className="home-about-social-links">
-              <li className="social-icons">
-                <a
-                  href="https://github.com/aaybee1234"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour  home-social-icons"
-                >
-                  <AiFillGithub />
-                </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://twitter.com/AbubakrArshad2"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour  home-social-icons"
-                >
-                  <AiOutlineTwitter />
-                </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://www.linkedin.com/in/abubakar-arshad-32223b202/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour  home-social-icons"
-                >
-                  <FaLinkedinIn />
-                </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://www.instagram.com/abubakr_here/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour home-social-icons"
-                >
-                  <AiFillInstagram />
-                </a>
-              </li>
+              {socialLinks.map(({ label, href, Icon }) => (
+                <li className="social-icons" key={label}>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="icon-colour home-social-icons"
+                    aria-label={label}
+                  >
+                    <Icon />
+                  </a>
+                </li>
+              ))}
             </ul>
           </Col>
         </Row>
