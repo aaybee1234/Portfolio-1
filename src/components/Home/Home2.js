@@ -1,7 +1,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import myImg from "../../Assets/avatar.svg";
+import myImg from "../../Assets/abubakr-avatar.svg";
 import Tilt from "react-parallax-tilt";
 import socialLinks from "../socialLinks";
 
@@ -50,7 +50,11 @@ function Home2() {
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="" />
+              <img
+                src={myImg}
+                className="img-fluid avatar-img"
+                alt="Illustrated avatar of Abubakr Arshad waving, in a hoodie with a laptop and server rack"
+              />
             </Tilt>
           </Col>
         </Row>

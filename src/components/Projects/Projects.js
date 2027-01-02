@@ -3,6 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 import oncall from "../../Assets/Projects/oncall-simulator.svg";
+import weather from "../../Assets/Projects/weather-app.svg";
 import emotion from "../../Assets/Projects/emotion.png";
 import editor from "../../Assets/Projects/codeEditor.png";
 import bitsOfCode from "../../Assets/Projects/blog.png";
@@ -19,6 +20,15 @@ const projects = [
     ghLink:
       "https://github.com/aaybee1234/Portfolio-1/blob/master/public/projects/oncall-simulator/index.html",
     ghLabel: "Code",
+    featured: true,
+  },
+  {
+    imgPath: weather,
+    title: "Weather API with CI/CD",
+    description:
+      "A Flask weather API packaged with Docker, with a GitHub Actions pipeline that lints the code, builds the image and pushes it to Docker Hub on every push to main.",
+    tags: ["Python", "Flask", "Docker", "GitHub Actions", "CI/CD"],
+    ghLink: "https://github.com/aaybee1234/Weather-app",
   },
   {
     imgPath: emotion,

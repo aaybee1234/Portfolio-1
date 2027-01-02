@@ -14,9 +14,11 @@ function ProjectCards({
   demoLink,
   demoLabel = "Demo",
   playLink,
+  featured = false,
 }) {
   return (
-    <Card className="project-card-view">
+    <Card className={`project-card-view${featured ? " featured" : ""}`}>
+      {featured && <span className="featured-badge">Featured</span>}
       <Card.Img variant="top" src={imgPath} alt={`${title} preview`} />
       <Card.Body>
         <Card.Title as="h3">{title}</Card.Title>
