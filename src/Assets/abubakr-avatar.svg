@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Waving avatar of a DevOps engineer in a navy hoodie with the hood up and magenta lining, face in shadow, glasses glowing with reflected code, trimmed beard lit from below by a laptop, with a server rack and on-call clock behind" style="display: block">
+<style>
+
+@keyframes up{from{transform:translateY(0)}to{transform:translateY(-96px)}}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-60px)}}
+@keyframes blink{50%{opacity:.15}}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.75}}
+.code{animation:up 6s linear infinite}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+.drift2{animation:drift 18s ease-in-out infinite alternate-reverse}
+.cur{animation:blink 1s steps(1) infinite}
+.glow{animation:glow 4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%,50%{transform:rotate(-14deg)}20%,40%{transform:rotate(10deg)}}
+.wave{transform-box:view-box;transform-origin:770px 880px;animation:wave 3.2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring{transform-box:view-box;transform-origin:512px 470px;animation:spin 40s linear infinite}
+.ring2{transform-box:view-box;transform-origin:512px 470px;animation:spin 60s linear infinite reverse}
+.sec{transform-box:view-box;transform-origin:150px 170px;animation:spin 60s steps(60) infinite}
+.led{animation:blink 1.4s infinite}.led2{animation:blink 2.1s infinite .5s}
+@media (prefers-reduced-motion:reduce){.code,.drift,.drift2,.cur,.glow,.wave,.ring,.ring2,.sec,.led,.led2{animation:none}}
+</style>
+<defs>
+<radialGradient id="bg" cx="50%" cy="78%" r="75%"><stop offset="0" stop-color="#15305a"></stop><stop offset="0.45" stop-color="#10163a"></stop><stop offset="1" stop-color="#07081a"></stop></radialGradient>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8b6cff" stop-opacity="0.45"></stop><stop offset="1" stop-color="#8b6cff" stop-opacity="0"></stop></radialGradient>
+<linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c120e"></stop><stop offset="0.42" stop-color="#4a3024"></stop><stop offset="0.7" stop-color="#b07b5c"></stop><stop offset="1" stop-color="#deaa8a"></stop></linearGradient>
+<linearGradient id="hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18203a"></stop><stop offset="1" stop-color="#223056"></stop></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"></feGaussianBlur></filter>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"></feGaussianBlur></filter>
+<clipPath id="lensL"><rect x="420" y="452" width="82" height="50" rx="12"></rect></clipPath>
+<clipPath id="lensR"><rect x="522" y="452" width="82" height="50" rx="12"></rect></clipPath>
+</defs>
+
+<rect width="1024" height="1024" fill="url(#bg)"></rect>
+<circle cx="512" cy="470" r="380" fill="url(#halo)"></circle>
+
+<g fill="none" stroke="#4fd8ff" stroke-width="2" opacity="0.35">
+<circle class="ring" cx="512" cy="470" r="300" stroke-dasharray="4 14"></circle>
+<circle class="ring2" cx="512" cy="470" r="336" stroke-dasharray="60 30 10 30" stroke="#8b6cff"></circle>
+<path d="M812 470 L900 470 L930 500 M512 170 L512 110 M380 200 L330 150 L260 150 M644 200 L694 150 L780 150"></path>
+</g>
+<g fill="#4fd8ff" opacity="0.6"><circle cx="930" cy="500" r="5"></circle><circle cx="260" cy="150" r="5"></circle><circle cx="780" cy="150" r="5"></circle><circle cx="512" cy="110" r="5"></circle></g>
+
+<g font-family="JetBrains Mono, monospace" font-weight="700" fill="#8b6cff">
+<g class="drift2" opacity="0.3">
+<text x="700" y="120" font-size="20">aws s3 sync</text>
+<text x="860" y="230" font-size="28">&lt;/&gt;</text>
+<text x="800" y="330" font-size="18">docker build</text>
+<text x="790" y="410" font-size="18" fill="#4fd8ff">kubectl apply</text>
+</g>
+</g>
+
+<g>
+<circle cx="150" cy="170" r="70" fill="#121632" stroke="#2f3665" stroke-width="6"></circle>
+<circle cx="150" cy="170" r="58" fill="#0a0d20"></circle>
+<g stroke="#5b6399" stroke-width="4" stroke-linecap="round"><path d="M150 118 L150 127"></path><path d="M150 213 L150 222"></path><path d="M98 170 L107 170"></path><path d="M193 170 L202 170"></path></g>
+<path d="M150 170 L176 170" stroke="#e9e4f7" stroke-width="6" stroke-linecap="round"></path>
+<path d="M150 170 L150 128" stroke="#e9e4f7" stroke-width="4" stroke-linecap="round"></path>
+<path class="sec" d="M150 180 L150 122" stroke="#8b6cff" stroke-width="2.5" stroke-linecap="round"></path>
+<circle cx="150" cy="170" r="5" fill="#8b6cff"></circle>
+<text x="150" y="200" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#4fd8ff">ON-CALL</text>
+</g>
+
+<g>
+<rect x="40" y="300" width="190" height="330" rx="12" fill="#121632" stroke="#2f3665" stroke-width="4"></rect>
+<rect x="56" y="318" width="158" height="50" rx="6" fill="#1b2046"></rect>
+<rect x="56" y="378" width="158" height="50" rx="6" fill="#1b2046"></rect>
+<rect x="56" y="438" width="158" height="50" rx="6" fill="#1b2046"></rect>
+<rect x="56" y="498" width="158" height="50" rx="6" fill="#1b2046"></rect>
+<rect x="56" y="558" width="158" height="50" rx="6" fill="#1b2046"></rect>
+<g fill="#2d3463"><rect x="112" y="336" width="86" height="6" rx="3"></rect><rect x="112" y="396" width="86" height="6" rx="3"></rect><rect x="112" y="456" width="86" height="6" rx="3"></rect><rect x="112" y="516" width="86" height="6" rx="3"></rect><rect x="112" y="576" width="86" height="6" rx="3"></rect></g>
+<circle class="led" cx="74" cy="343" r="6" fill="#4fd8ff"></circle><circle class="led2" cx="92" cy="343" r="6" fill="#8b6cff"></circle>
+<circle class="led2" cx="74" cy="403" r="6" fill="#4fd8ff"></circle><circle cx="92" cy="403" r="6" fill="#ff8fb1"></circle>
+<circle cx="74" cy="463" r="6" fill="#4fd8ff"></circle><circle class="led" cx="92" cy="463" r="6" fill="#8b6cff"></circle>
+<circle class="led" cx="74" cy="523" r="6" fill="#4fd8ff"></circle><circle class="led2" cx="92" cy="523" r="6" fill="#4fd8ff"></circle>
+<circle class="led2" cx="74" cy="583" r="6" fill="#4fd8ff"></circle><circle class="led" cx="92" cy="583" r="6" fill="#7dffb2"></circle>
+</g>
+
+<path d="M130 1024 C150 830 230 730 306 660 C280 530 300 320 404 236 C470 184 554 184 620 236 C724 320 744 530 718 660 C794 730 874 830 894 1024 Z" fill="url(#hood)"></path>
+<path d="M620 236 C724 320 744 530 718 660 C794 730 874 830 894 1024" stroke="#8b6cff" stroke-width="6" fill="none" opacity="0.75"></path>
+<path d="M404 236 C300 320 280 530 306 660" stroke="#2f3d6b" stroke-width="4" fill="none"></path>
+<path d="M440 220 C480 196 544 196 584 220" stroke="#2c3a66" stroke-width="5" fill="none" stroke-linecap="round"></path>
+
+<g transform="translate(512 470) scale(1.07 0.86) translate(-512 -470)">
+<path d="M350 484 C344 312 680 312 674 484 L674 616 C674 728 604 800 512 806 C420 800 350 728 350 616 Z" fill="#a31d55"></path>
+<path d="M350 484 C344 312 680 312 674 484" stroke="#c42a68" stroke-width="5" fill="none"></path>
+<path d="M372 492 C368 338 656 338 652 492 L652 616 C652 714 592 780 512 786 C432 780 372 714 372 616 Z" fill="#07070f"></path>
+
+<path d="M410 476 C410 384 614 384 614 476 L614 592 C612 670 566 730 512 736 C458 730 412 670 410 592 Z" fill="url(#face)"></path>
+<path d="M418 430 C446 388 566 380 606 416 C566 402 512 404 470 418 C450 424 432 432 418 430 Z" fill="#0f0a08"></path>
+<path d="M452 414 C480 398 530 396 560 404" stroke="#241813" stroke-width="4" fill="none" stroke-linecap="round"></path>
+
+<ellipse class="glow" cx="512" cy="478" rx="130" ry="46" fill="#4fd8ff" opacity="0.35" filter="url(#soft)"></ellipse>
+<rect x="420" y="452" width="82" height="50" rx="12" fill="#4fd8ff" opacity="0.85"></rect>
+<rect x="522" y="452" width="82" height="50" rx="12" fill="#4fd8ff" opacity="0.85"></rect>
+<g clip-path="url(#lensL)">
+<g class="code" fill="#07142a" opacity="0.75">
+<rect x="428" y="460" width="38" height="5" rx="2"></rect><rect x="470" y="460" width="22" height="5" rx="2"></rect>
+<rect x="436" y="472" width="50" height="5" rx="2"></rect>
+<rect x="436" y="484" width="24" height="5" rx="2"></rect><rect x="464" y="484" width="30" height="5" rx="2"></rect>
+<rect x="428" y="496" width="44" height="5" rx="2"></rect>
+<rect x="436" y="508" width="56" height="5" rx="2"></rect>
+<rect x="444" y="520" width="28" height="5" rx="2"></rect><rect x="476" y="520" width="18" height="5" rx="2"></rect>
+<rect x="428" y="532" width="34" height="5" rx="2"></rect>
+<rect x="436" y="544" width="48" height="5" rx="2"></rect>
+<rect x="428" y="556" width="38" height="5" rx="2"></rect><rect x="470" y="556" width="22" height="5" rx="2"></rect>
+<rect x="436" y="568" width="50" height="5" rx="2"></rect>
+<rect x="436" y="580" width="24" height="5" rx="2"></rect><rect x="464" y="580" width="30" height="5" rx="2"></rect>
+<rect x="428" y="592" width="44" height="5" rx="2"></rect>
+</g>
+</g>
+<g clip-path="url(#lensR)">
+<g class="code" fill="#07142a" opacity="0.75">
+<rect x="530" y="460" width="30" height="5" rx="2"></rect><rect x="564" y="460" width="30" height="5" rx="2"></rect>
+<rect x="538" y="472" width="44" height="5" rx="2"></rect>
+<rect x="530" y="484" width="56" height="5" rx="2"></rect>
+<rect x="538" y="496" width="26" height="5" rx="2"></rect><rect x="568" y="496" width="24" height="5" rx="2"></rect>
+<rect x="546" y="508" width="40" height="5" rx="2"></rect>
+<rect x="530" y="520" width="50" height="5" rx="2"></rect>
+<rect x="538" y="532" width="30" height="5" rx="2"></rect>
+<rect x="530" y="544" width="44" height="5" rx="2"></rect>
+<rect x="530" y="556" width="30" height="5" rx="2"></rect><rect x="564" y="556" width="30" height="5" rx="2"></rect>
+<rect x="538" y="568" width="44" height="5" rx="2"></rect>
+<rect x="530" y="580" width="56" height="5" rx="2"></rect>
+<rect x="538" y="592" width="26" height="5" rx="2"></rect>
+</g>
+<rect class="cur" x="584" y="488" width="8" height="8" fill="#07142a"></rect>
+</g>
+<path d="M432 460 L452 460 M534 460 L554 460" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.7"></path>
+<g fill="none" stroke="#0b0b12" stroke-width="7">
+<rect x="420" y="452" width="82" height="50" rx="12"></rect>
+<rect x="522" y="452" width="82" height="50" rx="12"></rect>
+<path d="M502 472 C508 466 516 466 522 472"></path>
+<path d="M420 468 L410 464 M604 468 L614 464"></path>
+</g>
+
+<path d="M498 556 C504 561 520 561 526 556" stroke="#8a5a3f" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+
+<path d="M412 548 C414 624 446 692 480 720 C496 734 528 734 544 720 C578 692 610 624 612 548 C606 570 596 588 582 600 C570 608 560 612 552 616 C556 644 538 662 512 662 C486 662 468 644 472 616 C464 612 454 608 442 600 C428 588 418 570 412 548 Z" fill="#241812" opacity="0.95"></path>
+<path d="M412 548 C410 520 412 500 414 486 C418 520 424 546 432 566 Z M612 548 C614 520 612 500 610 486 C606 520 600 546 592 566 Z" fill="#150e0b" opacity="0.55"></path>
+<path d="M426 590 C440 640 460 680 486 706 M598 590 C584 640 564 680 538 706 M446 600 C456 640 472 670 494 694 M578 600 C568 640 552 670 530 694 M500 676 L502 716 M524 676 L522 716 M512 668 L512 720" stroke="#4fd8ff" stroke-width="2" opacity="0.14" fill="none" stroke-linecap="round"></path>
+<path d="M470 716 C490 734 534 734 554 716" stroke="#4fd8ff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"></path>
+<path d="M464 614 C482 596 542 596 560 614 L556 630 C548 622 540 620 536 618 C526 614 520 614 512 616 C504 614 498 614 488 618 C484 620 476 622 468 630 Z" fill="#110a08"></path>
+<path d="M488 630 C500 637 526 636 540 626 C532 644 498 646 488 630 Z" fill="#b57a66"></path>
+<path d="M484 628 C500 635 526 634 544 622" stroke="#6b3d2f" stroke-width="4" fill="none" stroke-linecap="round"></path>
+
+</g>
+
+<ellipse class="glow" cx="512" cy="730" rx="240" ry="110" fill="#4fd8ff" opacity="0.22" filter="url(#blur)"></ellipse>
+
+<path d="M512 760 L512 1024" stroke="#121a30" stroke-width="6"></path>
+<g stroke="#e9e4f7" stroke-width="6" stroke-linecap="round" fill="none"><path d="M466 760 C462 820 468 880 462 930"></path><path d="M558 760 C562 820 556 880 562 930"></path></g>
+<g fill="#8b6cff"><rect x="455" y="926" width="14" height="24" rx="4"></rect><rect x="555" y="926" width="14" height="24" rx="4"></rect></g>
+
+<g class="wave">
+<path d="M760 900 C770 820 790 720 812 640" stroke="#223056" stroke-width="74" stroke-linecap="round" fill="none"></path>
+<rect x="778" y="610" width="70" height="26" rx="10" fill="#a31d55" transform="rotate(12 813 623)"></rect>
+<g fill="#c99272">
+<ellipse cx="824" cy="572" rx="38" ry="42"></ellipse>
+<rect x="788" y="496" width="18" height="70" rx="9" transform="rotate(-14 797 531)"></rect>
+<rect x="810" y="482" width="18" height="80" rx="9" transform="rotate(-4 819 522)"></rect>
+<rect x="832" y="486" width="18" height="76" rx="9" transform="rotate(6 841 524)"></rect>
+<rect x="852" y="502" width="16" height="62" rx="8" transform="rotate(16 860 533)"></rect>
+<rect x="770" y="560" width="48" height="18" rx="9" transform="rotate(-38 794 569)"></rect>
+</g>
+<path d="M800 586 C812 600 836 604 852 592" stroke="#9a6446" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<g stroke="#4fd8ff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.8"><path d="M884 500 C896 512 900 528 898 544"></path><path d="M904 484 C922 504 928 530 924 556"></path></g>
+</g>
+
+<ellipse class="glow" cx="512" cy="872" rx="230" ry="34" fill="#4fd8ff" opacity="0.6" filter="url(#soft)"></ellipse>
+<rect x="316" y="870" width="392" height="180" rx="16" fill="#2b3152" stroke="#444b78" stroke-width="4"></rect>
+<circle cx="512" cy="930" r="18" fill="none" stroke="#4fd8ff" stroke-width="3" opacity="0.8"></circle>
+<path d="M504 930 L510 936 L521 923" stroke="#4fd8ff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="352" y="900" width="86" height="44" rx="9" fill="#0f1224" transform="rotate(-8 395 922)"></rect>
+<text x="395" y="930" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="#4fd8ff" transform="rotate(-8 395 922)">&gt;_</text>
+<rect x="582" y="902" width="100" height="36" rx="18" fill="#8b6cff" transform="rotate(6 632 920)"></rect>
+<text x="632" y="926" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#0a0c1b" transform="rotate(6 632 920)">ON CALL</text>
+<rect x="462" y="968" width="100" height="30" rx="7" fill="#ffd65a"></rect>
+<text x="512" y="989" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="#0a0c1b">k8s · aws</text>
+</svg>

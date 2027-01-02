@@ -1,7 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Particle from "../Particle";
-import Github from "./Github";
 import Aboutcard from "./AboutCard";
 import Experience from "./Experience";
 import Skills from "./Skills";
@@ -44,8 +43,6 @@ function About() {
           Professional <strong className="purple">Skillset</strong>
         </h2>
         <Skills />
-
-        <Github />
       </Container>
     </Container>
   );
